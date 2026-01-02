@@ -30,6 +30,31 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": ["./assets/fonts/GeistMono-VariableFont_wght.ttf"],
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "GeistMono",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/GeistMono-VariableFont_wght.ttf",
+                    "weight": 400,
+                    "style": "normal"
+                  },
+                  {
+                    "path": "./assets/fonts/GeistMono-VariableFont_wght.ttf",
+                    "weight": 700,
+                    "style": "normal"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
       "expo-router"
     ],
     "experiments": {
